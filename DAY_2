@@ -1,0 +1,139 @@
+1. BY USING ESCAPE SEQUENCE
+class Main{
+    public static void main (String args[]){
+        System .out.println("NGP  \"cs \" batch");
+    }
+}
+
+2.USING SCANNER UNIT DIGIT:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        System.out.print(a%10);
+    }
+}
+
+3.TO GET THE FLOAT VALUE
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+     Scanner sc =  new Scanner (System.in);
+     Float a = sc.nextFloat();
+     System.out.println("The give float is:"+a);
+     
+    }
+}
+
+4.TO GET 2 VALUE DECIMAL:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner obj = new Scanner (System.in);
+       Float f=obj.nextFloat();
+       System.out.printf("%.2f",f);
+    }
+}
+5.USING CHARACTER:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner obj = new Scanner (System.in);
+       char ch=obj.next().charAt(0);
+       System.out.print(ch);
+    }
+}
+6. EQUAL OR NOT
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+     Scanner sc =  new Scanner (System.in);
+     int a=sc.nextInt();
+     if (a==0)
+     System.out.println("Equal");
+     else
+     System.out.println("Not Equal");
+     
+    }
+}
+7.
+NANDHANA G 25SC027
+2:37 PM (1 minute ago)
+to me
+
+7.GREATER VALUE:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        int b=obj.nextInt();
+        if(a>b){
+            System.out.println(a+ "is greater");
+            }else{
+                System.out.println(b+ "is greater");
+            }
+        }
+    }
+8.POSITIVE OR NEGATIVE:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a>0){
+            System.out.println("Positive");
+            }else if(a<0){
+                System.out.println("Negative ");
+            }else{
+                System.out.println("Zero");
+            }
+        }
+    }
+9.DIVISIBLE BY 3:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a%3==0){
+            System.out.println("DIVISIBLE BY 3");
+        }else{
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS " +a%3);
+        }
+           
+        }
+    }
+10.
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a%3==0 && a%5==0){
+            System.out.print("HiHello");
+        }else if(a%5==0){
+            System.out.print("Hello");
+        }else if(a%3==0){
+            System.out.print("Hello");
+        }
+           
+        }
+    }
+11.LEAP YEAR OR NOT LEAP YEAR:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a%4==0 || (a%400==0 && a%100!=0)){
+            System.out.print("The given year is leap year");
+        }else{
+            System.out.print("The given year is not a leap year");
+        }
+           
+        }
+    }
