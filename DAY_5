@@ -746,6 +746,61 @@ class Main{
         c++;
         a = a+arr[i];
         }}
+
+16.input: 10 20 30 40 50
+output: 20 10 40 30 50
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int[] a = new int[5];
+
+        for (int i = 0; i < 5; i++) {
+            a[i] = sc.nextInt();
+        }
+
+        for (int i = 0; i < 4; i += 2) {
+            int temp = a[i];
+            a[i] = a[i + 1];
+            a[i + 1] = temp;
+        }
+
+        for (int i = 0; i < 5; i++) {
+            System.out.print(a[i] + " ");
+        }
+    }
+}
+17.input: 10 20 30 40 50 60
+output 20 10 40 30 60 50
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = 6;
+        int[] a = new int[n];
+
+        for (int i = 0; i < n; i++) {
+            a[i] = sc.nextInt();
+        }
+
+        for (int i = 0; i < n - 1; i += 2) {
+            int temp = a[i];
+            a[i] = a[i + 1];
+            a[i + 1] = temp;
+        }
+
+        for (int i = 0; i < n; i++) {
+            System.out.print(a[i] + " ");
+        }
+    }
+}
+
         avg = (float)a/c;
         System.out.printf("%.2f",avg);
        
