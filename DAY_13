@@ -445,3 +445,120 @@ class Main{
         System.out.println(ts);
     }
 }
+
+
+import java.util.*;
+
+public class PriorityQueueDemo {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq1 = new PriorityQueue<>();
+        pq1.add(30);
+        pq1.add(10);
+        pq1.add(20);
+
+        PriorityQueue<Integer> pq2 = new PriorityQueue<>();
+        pq2.offer(30);
+        pq2.offer(10);
+        pq2.offer(20);
+
+        PriorityQueue<Integer> pq3 = new PriorityQueue<>();
+        pq3.add(30);
+        pq3.add(10);
+        pq3.remove();
+
+        PriorityQueue<Integer> pq4 = new PriorityQueue<>();
+        pq4.add(30);
+        pq4.add(10);
+        pq4.poll();
+
+        PriorityQueue<Integer> pq5 = new PriorityQueue<>();
+        pq5.add(30);
+        pq5.add(10);
+        pq5.element();
+
+        PriorityQueue<Integer> pq6 = new PriorityQueue<>();
+        pq6.add(30);
+        pq6.add(10);
+        pq6.peek();
+
+        PriorityQueue<Integer> pq7 = new PriorityQueue<>();
+        pq7.add(10);
+        pq7.add(20);
+        pq7.size();
+
+        PriorityQueue<Integer> pq8 = new PriorityQueue<>();
+        pq8.add(10);
+        pq8.isEmpty();
+
+        PriorityQueue<Integer> pq9 = new PriorityQueue<>();
+        pq9.add(10);
+        pq9.add(20);
+        pq9.contains(20);
+
+        PriorityQueue<Integer> pq10 = new PriorityQueue<>();
+        pq10.add(10);
+        pq10.add(20);
+        pq10.clear();
+
+        PriorityQueue<Integer> pq11 = new PriorityQueue<>(Collections.reverseOrder());
+        pq11.comparator();
+    }
+}
+import java.util.*;
+
+public class PriorityQueueDemo {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq1 = new PriorityQueue<>();
+        pq1.add(30);
+        pq1.add(10);
+        pq1.add(20);
+
+        PriorityQueue<Integer> pq2 = new PriorityQueue<>();
+        pq2.offer(30);
+        pq2.offer(10);
+        pq2.offer(20);
+
+        PriorityQueue<Integer> pq3 = new PriorityQueue<>();
+        pq3.add(30);
+        pq3.add(10);
+        pq3.remove();
+
+        PriorityQueue<Integer> pq4 = new PriorityQueue<>();
+        pq4.add(30);
+        pq4.add(10);
+        pq4.poll();
+
+        PriorityQueue<Integer> pq5 = new PriorityQueue<>();
+        pq5.add(30);
+        pq5.add(10);
+        pq5.element();
+
+        PriorityQueue<Integer> pq6 = new PriorityQueue<>();
+        pq6.add(30);
+        pq6.add(10);
+        pq6.peek();
+
+        PriorityQueue<Integer> pq7 = new PriorityQueue<>();
+        pq7.add(10);
+        pq7.add(20);
+        pq7.size();
+
+        PriorityQueue<Integer> pq8 = new PriorityQueue<>();
+        pq8.add(10);
+        pq8.isEmpty();
+
+        PriorityQueue<Integer> pq9 = new PriorityQueue<>();
+        pq9.add(10);
+        pq9.add(20);
+        pq9.contains(20);
+
+        PriorityQueue<Integer> pq10 = new PriorityQueue<>();
+        pq10.add(10);
+        pq10.add(20);
+        pq10.clear();
+
+        PriorityQueue<Integer> pq11 = new PriorityQueue<>(Collections.reverseOrder());
+        pq11.comparator();
+    }
+}
+
