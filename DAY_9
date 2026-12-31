@@ -1,1 +1,145 @@
+1.CONSTRUCTOR:
+class Main{
+     int rollno;
+     String name;
+     Main(){
+         System.out.printf(rollno+" "+name);
+     }
+     public static void main (String[] args) {
+        Main obj=new Main();
+     }
+}
+2.PARAMETERIZED CONSTRUCTOR:
+import java.util.*;
+class Main{
+     int rollno;
+     String name;
+     Main(int n,String r){
+         this.rollno=n;
+         this.name=r;
+         System.out.printf(rollno+" "+name);
+     }
+     public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        String r=sc.nextLine();
+        Main obj=new Main(n,r);
+     }
+}
+3.COPY CONSTRUCTOR:
+import java.util.*;
+class Main{
+     int rollno;
+     String name;
+     Main(int n,String r){
+         this.rollno=n;
+         this.name=r;
+     }Main(Main obj1){
+        obj1.rollno=23;
+        obj1.name="abc";
+     }
+     void display(){
+         System.out.print(rollno+" "+name);
+     }
+     public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        String r=sc.nextLine();
+        Main obj1=new Main(n,r);
+        Main obj2=new Main(obj1);
+        obj1.display();
+     }
+}
+4.AREA OF RECTANGLE:
+import java.util.*;
+class Main{
+     int length;
+     int breadth;
+     Main(int l,int b){
+         this.length=l;
+         this.breadth=b;
+     }
+     void display(){
+         System.out.print(length*breadth);
+     }
+     public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int l=sc.nextInt();
+        int b=sc.nextInt();
+        Main obj1=new Main(l,b);
+        obj1.display();
+     }
+}
+5.SIMPLE INTEREST:
+import java.util.*;
+class Main{
+     int p;
+     int r;
+     int t;
+     Main(int p,int r,int t){
+         this.p=p;
+         this.r=r;
+         this.t=t;
+     }
+     void display(){
+         System.out.print("SI :"+(p*r*t)/100);
+     }
+     public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int p=sc.nextInt();
+        int r=sc.nextInt();
+        int t=sc.nextInt();
+        Main obj1=new Main(p,r,t);
+        obj1.display();
+     }
+}
+6.PERFECT SQUARE OR NOT A PERFECT SQUARE:
+import java.util.*;
+class Main{
+    static void ps(){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<n/2;i++){
+            if(i*i==0){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0){
+            System.out.print("Not a Perfect Square");
+        }
+    }
+    public static void main(String[]args){
+        Main obj=new Main();
+        obj.ps();
+    }
+}
+7.PERFERT CUBE OR NOT PERFECT CUBE:
+import java.util.*;
+class Main {
 
+    void ps(int n) {
+        int x = 0;
+        for (int i = 0; i <= n / 2; i++) {
+            if (i * i * i == n) {
+                x = 1;
+                System.out.print("Perfect cube");
+                break;
+            }
+        }
+
+        if (x == 0)
+            System.out.print("Not a Perfect cube");
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        Main obj = new Main();
+        obj.ps(n);
+    }
+}
