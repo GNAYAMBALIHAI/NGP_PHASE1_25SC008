@@ -1,5 +1,11 @@
-HASH SET
-1. add()
+
+NANDHANA G 25SC027 <25sc027@drngpit.ac.in>
+10:21 AM (41 minutes ago)
+to me
+
+******HASHSET*****:
+
+. add()
 Adds an element to the HashSet. Duplicate elements are not allowed.
 HashSet<Integer> hs = new HashSet<>();
 hs.add(10);
@@ -88,39 +94,151 @@ hs.add(20);
 hs.add(30);
 
 Iterator<Integer> it = hs.iterator();
- while (it.hasNext()) {
-            System.out.println(it.next());
-        }
-COODING PART
+
+PROGRAM:
+
+1.HASHSET ADD ELEMENTS:
 import java.util.*;
 class Main{
     public static void main (String[] args) {
-        HashSet <Integer> hs=new HashSet();
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
         hs.add(10);
         hs.add(20);
-        hs.add(80);
+        hs.add(30);
         System.out.println(hs);
-        hs.remove(10);
-        System.out.println(hs);
-        System.out.println(hs.contains(80));
-        System.out.println(hs.size());
-        HashSet <Integer>hs2=new HashSet();
-        hs2.add(30);
-        hs2.add(20);
-        System.out.println(hs2);
-        System.out.println(hs.addAll(hs2));
-        System.out.println(hs2);
-       // System.out.println(hs.removeAll(hs2));
-       // System.out.println(hs);
-        System.out.println(hs.retainAll(hs2));
-        System.out.println(hs);
-        Iterator<Integer> it = hs.iterator();
-          while (it.hasNext()) {
-            System.out.println(it.next());
-        }
     }
 }
-LINKED HASHSET
+2.HASHSET REMOVE ELEMENT:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs);
+    }
+}
+3.HASHSET IF ELEMENTS CONTAINS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs.contains(20));
+    }
+}
+4.HASHSET SIZE OF LIST ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs.size());
+    }
+}
+5.HASHSET FIND EMPTY SET OUTPUT AS BOOLEAN:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        System.out.println(hs.isEmpty());
+    }
+}
+6.HASHSET clear() OUTPUT AS EMPTY SET:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(20);
+        hs.clear();
+        System.out.println(hs);
+    }
+}
+7.HASHSET addALL():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        HashSet<Integer> hs2=new HashSet<Integer>();
+        hs2.add(40);
+        hs2.add(50);
+        hs.addAll(hs2);
+        System.out.println(hs);
+    }
+}
+8.HASHSET removeALL():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        HashSet<Integer> hs2=new HashSet<Integer>();
+        hs2.add(20);
+        hs2.add(10);
+        hs.removeAll(hs2);
+        System.out.println(hs);
+    }
+}
+9.HASHSET reatainAll() OUTPUT AS RETAIN ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        HashSet<Integer> hs2=new HashSet<Integer>();
+        hs2.add(20);
+        hs2.add(10);
+        hs.retainAll(hs2);
+        System.out.println(hs);
+    }
+}
+10.HASHSET ITERATOR OUTPUT AS ITREATING KEY:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        HashSet hs=new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        Iterator<Integer> it=hs.iterator();
+        System.out.println(it);
+    }
+}
+
+******LINKESDHASHSET******:
+
 Common Inbuilt Methods in LinkedHashSet
 1. add()
 Adds an element to the LinkedHashSet. Duplicate elements are not allowed.
@@ -212,36 +330,145 @@ lhs.add(20);
 lhs.add(30);
 
 Iterator<Integer> it = lhs.iterator();
-COODING PART
+
+PROGRAM:
+
+11.LINKEDHASHSET ADD ELEMENTS:
 import java.util.*;
 class Main{
     public static void main (String[] args) {
-        LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
         lhs.add(10);
         lhs.add(20);
         lhs.add(30);
         System.out.println(lhs);
-        lhs.remove(10);
-        System.out.println(lhs);
-        System.out.println(lhs.contains(20));
-        System.out.println( lhs.size());
-        System.out.println(lhs.isEmpty());
-        //lhs.clear();
-        System.out.println(lhs);
-       // System.out.println(lhs.isEmpty());
-       LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
-       lhs2.add(10);
-       lhs2.add(30);
-       lhs.addAll(lhs2);
-       System.out.println(lhs);
-       System.out.println(lhs2);
-       lhs.retainAll(lhs2);
-       System.out.println(lhs);
-       
-       
-       }
+    }
 }
-TREE SET
+12.LINKEDHASHSET REMOVE ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        lhs.remove(20);
+        System.out.println(lhs);
+    }
+}
+13.LINKEDHASHSET CONTAINS ELEMENTS OUTPUT AS BOOLEAN:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        System.out.println(lhs.contains(20));
+    }
+}
+14.LINKEDHASHSET FIND SIZE OF ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        System.out.println(lhs.size());
+    }
+}
+15.LINKEDHASHSET isEMPTY() OUTPUT AS BOOLEAN:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        System.out.println(lhs.isEmpty());
+    }
+}
+16.LINKEDHASHSET clear() OUTPUT AS []:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        lhs.clear();
+        System.out.println(lhs);
+    }
+}
+17.LINKEDHASHSET addAll():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        LinkedHashSet<Integer> lhs2=new LinkedHashSet<>();
+        lhs2.add(40);
+        lhs2.add(50);
+        lhs.addAll(lhs2);
+        System.out.println(lhs);
+    }
+}
+18.LINKESDHSHSET removeAll():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        LinkedHashSet<Integer> lhs2=new LinkedHashSet<>();
+        lhs2.add(10);
+        lhs2.add(30);
+        lhs.removeAll(lhs2);
+        System.out.println(lhs);
+    }
+}
+19.LINKEDHASHSET retainAll() OUTPUT AS COMMON ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        LinkedHashSet<Integer> lhs2=new LinkedHashSet<>();
+        lhs2.add(10);
+        lhs2.add(30);
+        lhs.retainAll(lhs2);
+        System.out.println(lhs);
+    }
+}
+20.LINKESHASHSET iterator() OUTPUT AS ITERATOR KEY:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        LinkedHashSet<Integer> lhs=new LinkedHashSet();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        Iterator<Integer> it = lhs.iterator();
+        System.out.println(it);
+    }
+}
+
+*****TREESET*****:
+
 1. add()
 Adds an element to the TreeSet. Duplicate elements are not allowed. Elements are stored in ascending order by default.
 TreeSet<Integer> ts = new TreeSet<>();
@@ -402,283 +629,1651 @@ ts.add(10);
 ts.add(20);
 ts.add(30);
 ts.add(40);
-ts.subSet(10, 30);
-COODING PART
+ts.subSet(10, 30);  
+
+PROGRAM:
+
+21.TREESET ADD():
 import java.util.*;
 class Main{
     public static void main (String[] args) {
-        TreeSet<Integer>ts=new TreeSet();
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
         ts.add(10);
-        ts.add(90);
         ts.add(20);
+        ts.add(30);
         System.out.println(ts);
+    }
+}
+22.TREESET remove():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.remove(10);
+        System.out.println(ts);
+    }
+}
+23.TREESET contains() OUTPUT AS BOOLEAN:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.remove(10);
+        System.out.println(ts.contains(30));
+    }
+}
+24.TREESET size() OF ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.remove(10);
         System.out.println(ts.size());
-        System.out.println(ts.pollFirst());
-        System.out.println(ts.pollLast());
-        System.out.println(ts.higher(12));
-        System.out.println(ts.lower(12));
-        TreeSet<Integer>ts2=new TreeSet();
-        ts2.add(10);
-        ts2.add(90);
-        ts2.add(20);
-        System.out.println(ts2);
+    }
+}
+25.TREESET isEmpty() OUTPUT AS BOOLEAN:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.remove(10);
+        System.out.println(ts.isEmpty());
+    }
+}
+26.TREESET clear() OUTPUT AS BOOLEAN:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.clear();
+        System.out.println(ts.isEmpty());
+    }
+}
+27.TREESET addAll() ELEMENNTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        TreeSet<Integer> ts2=new TreeSet();
+        ts2.add(50);
+        ts2.add(40);
         ts.addAll(ts2);
-        System.out.println(ts.subSet(10,20));
         System.out.println(ts);
-        ts.descendingSet();
-        System.out.println(ts.descendingSet());
-        System.out.println(ts.ceiling(15));
-        System.out.println(ts.floor(12));
+    }
+}
+28.TREESET removeAll() ELMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        TreeSet<Integer> ts2=new TreeSet();
+        ts2.add(20);
+        ts.removeAll(ts2);
+        System.out.println(ts);
+    }
+}
+29.TREESET retainAll() ELMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        TreeSet<Integer> ts2=new TreeSet();
+        ts2.add(20);
         ts.retainAll(ts2);
         System.out.println(ts);
-        //ts.removeAll(ts2);
-        System.out.println(ts);
-        System.out.println(ts.isEmpty());
-        //ts.clear();
-        System.out.println(ts);
+    }
+}
+30.TREESET iterator() OUTPUT AS ITERATOR KEY:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
         Iterator<Integer> it = ts.iterator();
-        while (it.hasNext()) {
+        System.out.println(it);
+    }
+}
+31.TREESET first() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.first());
+    }
+}
+32.TREESET last() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.last());
+    }
+}
+33.TREESET higher() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.higher(20));
+    }
+}
+34.TREESET lower() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.lower(20));
+    }
+}
+35.TREESET ceiling() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.ceiling(25));
+    }
+}
+36.TREESET floor() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.floor(25));
+    }
+}
+37.TREESET pollFirst() Elementts:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.pollFirst());
+    }
+}
+38.TREESET pollLast() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.pollLast());
+    }
+}
+39.TREESET descendingSet() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.descendingSet());
+    }
+}
+40.TREESET subSet() ELEMENTS :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        TreeSet<Integer> ts=new TreeSet();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(40);
+        ts.add(50);
+        ts.add(60);
+        System.out.println(ts.subSet(10,60));
+    }
+}
+ 
+
+*****QUEUE WITH LINKEDLIST*****:
+1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+
+6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+
+8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+
+9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+
+10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
+
+
+PROGRAM:
+
+41.QUEUE add() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q);
+    }
+}
+42.OUEUE offer():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q.offer(40));
+    }
+}
+43.OUEUE remove() ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        q.remove(20);
+        System.out.println(q);
+    }
+}
+44.OUEUE poll()ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q.poll());
+    }
+}
+45.OUEUE element():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q.element());
+    }
+}
+46.OUEUE peek():
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q.peek());
+    }
+}
+47.OUEUE size() ELEMENT:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q.size());
+    }
+}
+48.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q.isEmpty());
+    }
+}
+49.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println(q.isEmpty());
+    }
+}
+50.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        q.clear();
+        System.out.println(q);
+    }
+}
+51.
+
+ARRAYDEQUE
+==================
+
+ArrayDeque is a class in Java.
+It is used to store elements from both ends.
+It allows insertion and deletion at both ends.
+It does not allow null elements.
+It can be used as a Queue and Stack.
+
+IMPORT:
+-------
+import java.util.*;
+
+CREATE ARRAYDEQUE:
+------------------
+ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+
+1. add()
+--------
+Adds an element at the end.
+
+Syntax:
+obj.add(10);
+obj.add(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+2. addFirst()
+-------------
+Adds an element at the beginning.
+
+Syntax:
+obj.addFirst(5);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.addFirst(5);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 10, 20]
+
+
+3. addLast()
+------------
+Adds an element at the end.
+
+Syntax:
+obj.addLast(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.addLast(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+4. offer()
+----------
+Adds an element at the end.
+
+Syntax:
+obj.offer(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.offer(10);
+        obj.offer(20);
+        obj.offer(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+5. offerFirst()
+---------------
+Adds an element at the beginning.
+
+Syntax:
+obj.offerFirst(5);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.offerFirst(5);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 10, 20]
+
+
+6. offerLast()
+--------------
+Adds an element at the end.
+
+Syntax:
+obj.offerLast(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.offerLast(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+7. getFirst()
+-------------
+Returns the first element.
+
+Syntax:
+obj.getFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.getFirst());
+    }
+}
+
+Output:
+10
+
+
+8. getLast()
+------------
+Returns the last element.
+
+Syntax:
+obj.getLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.getLast());
+    }
+}
+
+Output:
+30
+
+
+9. peek()
+---------
+Returns the first element without removing it.
+
+Syntax:
+obj.peek();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.peek());
+        System.out.println(obj);
+    }
+}
+
+Output:
+10
+[10, 20, 30]
+
+
+10. peekFirst()
+---------------
+Returns the first element without removing it.
+
+Syntax:
+obj.peekFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.peekFirst());
+    }
+}
+
+Output:
+10
+
+
+11. peekLast()
+--------------
+Returns the last element without removing it.
+
+Syntax:
+obj.peekLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.peekLast());
+    }
+}
+
+Output:
+30
+
+
+12. remove()
+------------
+Removes and returns the first element.
+
+Syntax:
+obj.remove();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.remove();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+13. removeFirst()
+-----------------
+Removes the first element.
+
+Syntax:
+obj.removeFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.removeFirst();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+14. removeLast()
+----------------
+Removes the last element.
+
+Syntax:
+obj.removeLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.removeLast();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20]
+
+
+15. poll()
+----------
+Removes and returns the first element.
+Returns null if the deque is empty.
+
+Syntax:
+obj.poll();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.poll());
+        System.out.println(obj);
+    }
+}
+
+Output:
+10
+[20, 30]
+
+
+16. pollFirst()
+---------------
+Removes and returns the first element.
+
+Syntax:
+obj.pollFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.pollFirst());
+        System.out.println(obj);
+    }
+}
+
+Output:
+10
+[20, 30]
+
+
+17. pollLast()
+--------------
+Removes and returns the last element.
+
+Syntax:
+obj.pollLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.pollLast());
+        System.out.println(obj);
+    }
+}
+
+Output:
+30
+[10, 20]
+
+
+18. contains()
+--------------
+Checks whether an element exists or not.
+
+Syntax:
+obj.contains(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.contains(20));
+    }
+}
+
+Output:
+true
+
+
+19. size()
+----------
+Returns the total number of elements.
+
+Syntax:
+obj.size();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.size());
+    }
+}
+
+Output:
+3
+
+
+20. clear()
+-----------
+Removes all elements.
+
+Syntax:
+obj.clear();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.clear();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[]
+
+
+21. isEmpty()
+-------------
+Checks whether the deque is empty.
+
+Syntax:
+obj.isEmpty();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        System.out.println(obj.isEmpty());
+    }
+}
+
+Output:
+true
+
+
+22. push()
+----------
+Adds an element at the beginning.
+Used as a Stack operation.
+
+Syntax:
+obj.push(10);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.push(10);
+        obj.push(20);
+        obj.push(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[30, 20, 10]
+
+
+23. pop()
+---------
+Removes and returns the first element.
+Used as a Stack operation.
+
+Syntax:
+obj.pop();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.push(10);
+        obj.push(20);
+        obj.push(30);
+
+        System.out.println(obj.pop());
+        System.out.println(obj);
+    }
+}
+
+Output:
+30
+[20, 10]
+
+
+PRIORITY QUEUE
+1. add()
+--------
+Used to add elements to the PriorityQueue.
+
+Syntax:
+obj.add(10);
+obj.add(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner x = new Scanner(System.in);
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        int n = x.nextInt();
+
+        for(int i = 0; i < n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+
+        System.out.println(obj);
+    }
+}
+
+Input:
+3
+30 10 20
+
+Output:
+[10, 30, 20]
+
+
+2. offer()
+----------
+Adds an element to the PriorityQueue.
+
+Syntax:
+obj.offer(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.offer(10);
+        obj.offer(20);
+        obj.offer(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+3. peek()
+---------
+Returns the highest-priority element without removing it.
+
+Syntax:
+obj.peek();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.peek());
+    }
+}
+
+Output:
+10
+
+
+4. element()
+------------
+Returns the highest-priority element.
+
+Syntax:
+obj.element();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.element());
+    }
+}
+
+Output:
+10
+
+
+5. poll()
+---------
+Removes and returns the highest-priority element.
+Returns null if the queue is empty.
+
+Syntax:
+obj.poll();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        obj.poll();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+6. remove()
+-----------
+Removes the highest-priority element.
+
+Syntax:
+obj.remove();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        obj.remove();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+7. contains()
+--------------
+Checks whether an element exists or not.
+
+Syntax:
+obj.contains(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.contains(20));
+    }
+}
+
+Output:
+true
+
+
+8. size()
+----------
+Returns the total number of elements.
+
+Syntax:
+obj.size();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.size());
+    }
+}
+
+Output:
+3
+
+
+9. clear()
+-----------
+Removes all elements from the PriorityQueue.
+
+Syntax:
+obj.clear();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.clear();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[]
+
+
+10. isEmpty()
+-------------
+Checks whether the PriorityQueue is empty.
+
+Syntax:
+obj.isEmpty();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        System.out.println(obj.isEmpty());
+    }
+}
+
+Output:
+true
+
+
+11. remove(Object)
+------------------
+Removes a particular element.
+
+Syntax:
+obj.remove(Integer.valueOf(20));
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.remove(Integer.valueOf(20));
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 30]
+
+
+12. comparator()
+----------------
+Returns the comparator used for ordering.
+Returns null when natural ordering is used.
+
+Syntax:
+obj.comparator();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.comparator());
+    }
+}
+
+Output:
+null
+
+
+13. addAll()
+------------
+Adds all elements from another collection.
+
+Syntax:
+obj.addAll(list);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        ArrayList<Integer> list = new ArrayList<Integer>();
+
+        list.add(30);
+        list.add(10);
+        list.add(20);
+
+        obj.addAll(list);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 30, 20]
+
+
+14. removeAll()
+---------------
+Removes all matching elements from the queue.
+
+Syntax:
+obj.removeAll(list);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        ArrayList<Integer> list = new ArrayList<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        list.add(10);
+        list.add(20);
+
+        obj.removeAll(list);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[30]
+
+
+15. retainAll()
+---------------
+Keeps only the elements present in another collection.
+
+Syntax:
+obj.retainAll(list);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        ArrayList<Integer> list = new ArrayList<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        list.add(10);
+        list.add(30);
+
+        obj.retainAll(list);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 30]
+
+
+16. iterator()
+--------------
+Used to access elements one by one.
+
+Syntax:
+Iterator<Integer> it = obj.iterator();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        Iterator<Integer> it = obj.iterator();
+
+        while(it.hasNext())
+        {
             System.out.println(it.next());
         }
-        System.out.println(ts.contains(20));
-        ts.remove(20);
-        System.out.println(ts);
     }
 }
 
+Output:
+Iteration order is not guaranteed to be sorted.
 
+
+17. toArray()
+-------------
+Converts the PriorityQueue into an array.
+
+Syntax:
+obj.toArray();
+
+Code:
 import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
 
-public class PriorityQueueDemo {
-    public static void main(String[] args) {
-        PriorityQueue<Integer> pq1 = new PriorityQueue<>();
-        pq1.add(30);
-        pq1.add(10);
-        pq1.add(20);
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
 
-        PriorityQueue<Integer> pq2 = new PriorityQueue<>();
-        pq2.offer(30);
-        pq2.offer(10);
-        pq2.offer(20);
+        Object[] a = obj.toArray();
 
-        PriorityQueue<Integer> pq3 = new PriorityQueue<>();
-        pq3.add(30);
-        pq3.add(10);
-        pq3.remove();
-
-        PriorityQueue<Integer> pq4 = new PriorityQueue<>();
-        pq4.add(30);
-        pq4.add(10);
-        pq4.poll();
-
-        PriorityQueue<Integer> pq5 = new PriorityQueue<>();
-        pq5.add(30);
-        pq5.add(10);
-        pq5.element();
-
-        PriorityQueue<Integer> pq6 = new PriorityQueue<>();
-        pq6.add(30);
-        pq6.add(10);
-        pq6.peek();
-
-        PriorityQueue<Integer> pq7 = new PriorityQueue<>();
-        pq7.add(10);
-        pq7.add(20);
-        pq7.size();
-
-        PriorityQueue<Integer> pq8 = new PriorityQueue<>();
-        pq8.add(10);
-        pq8.isEmpty();
-
-        PriorityQueue<Integer> pq9 = new PriorityQueue<>();
-        pq9.add(10);
-        pq9.add(20);
-        pq9.contains(20);
-
-        PriorityQueue<Integer> pq10 = new PriorityQueue<>();
-        pq10.add(10);
-        pq10.add(20);
-        pq10.clear();
-
-        PriorityQueue<Integer> pq11 = new PriorityQueue<>(Collections.reverseOrder());
-        pq11.comparator();
+        System.out.println(Arrays.toString(a));
     }
 }
+
+Output:
+[10, 30, 20]
+
+
+18. Descending Order
+--------------------
+Creates a PriorityQueue in descending order (Max Heap).
+
+Syntax:
+PriorityQueue<Integer> obj =
+new PriorityQueue<Integer>(Collections.reverseOrder());
+
+Code:
 import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj =
+        new PriorityQueue<Integer>(Collections.reverseOrder());
 
-public class PriorityQueueDemo {
-    public static void main(String[] args) {
-        PriorityQueue<Integer> pq1 = new PriorityQueue<>();
-        pq1.add(30);
-        pq1.add(10);
-        pq1.add(20);
+        obj.add(10);
+        obj.add(30);
+        obj.add(20);
 
-        PriorityQueue<Integer> pq2 = new PriorityQueue<>();
-        pq2.offer(30);
-        pq2.offer(10);
-        pq2.offer(20);
-
-        PriorityQueue<Integer> pq3 = new PriorityQueue<>();
-        pq3.add(30);
-        pq3.add(10);
-        pq3.remove();
-
-        PriorityQueue<Integer> pq4 = new PriorityQueue<>();
-        pq4.add(30);
-        pq4.add(10);
-        pq4.poll();
-
-        PriorityQueue<Integer> pq5 = new PriorityQueue<>();
-        pq5.add(30);
-        pq5.add(10);
-        pq5.element();
-
-        PriorityQueue<Integer> pq6 = new PriorityQueue<>();
-        pq6.add(30);
-        pq6.add(10);
-        pq6.peek();
-
-        PriorityQueue<Integer> pq7 = new PriorityQueue<>();
-        pq7.add(10);
-        pq7.add(20);
-        pq7.size();
-
-        PriorityQueue<Integer> pq8 = new PriorityQueue<>();
-        pq8.add(10);
-        pq8.isEmpty();
-
-        PriorityQueue<Integer> pq9 = new PriorityQueue<>();
-        pq9.add(10);
-        pq9.add(20);
-        pq9.contains(20);
-
-        PriorityQueue<Integer> pq10 = new PriorityQueue<>();
-        pq10.add(10);
-        pq10.add(20);
-        pq10.clear();
-
-        PriorityQueue<Integer> pq11 = new PriorityQueue<>(Collections.reverseOrder());
-        pq11.comparator();
-    }
-}
-1. add(): Inserts an element into the priority queue based on priority. Throws an exception if the element cannot be compared or is null.
-2. offer(): Inserts an element into the priority queue. Returns true if the insertion is successful.
-3. remove(): Removes and returns the highest-priority (smallest) element. Throws an exception if the queue is empty.
-4. poll(): Removes and returns the highest-priority element. Returns null if the queue is empty.
-5. element(): Returns the highest-priority element without removing it. Throws an exception if the queue is empty.
-6. peek(): Returns the highest-priority element without removing it. Returns null if the queue is empty.
-7. size(): Returns the total number of elements present in the priority queue.
-8. isEmpty(): Checks whether the priority queue is empty. Returns true if empty, otherwise false.
-9. contains(): Checks whether the specified element is present in the priority queue.
-10. clear(): Removes all elements from the priority queue.
-11. comparator(): Returns the comparator used to order the elements, or null if natural ordering is used.
-DEQUEUE
-addFirst(): Inserts an element at the front of the deque. Throws an exception if the deque is full.
-addLast(): Inserts an element at the end of the deque. Throws an exception if the deque is full.
-offerFirst(): Inserts an element at the front of the deque. Returns true if successful, otherwise false.
-offerLast(): Inserts an element at the end of the deque. Returns true if successful, otherwise false.
-removeFirst(): Removes and returns the first element from the deque. Throws an exception if empty.
-removeLast(): Removes and returns the last element from the deque. Throws an exception if empty.
-pollFirst(): Removes and returns the first element from the deque. Returns null if empty.
-pollLast(): Removes and returns the last element from the deque. Returns null if empty.
-getFirst(): Returns the first element without removing it. Throws an exception if empty.
-getLast(): Returns the last element without removing it. Throws an exception if empty.
-peekFirst(): Returns the first element without removing it. Returns null if empty.
-peekLast(): Returns the last element without removing it. Returns null if empty.
-push(): Inserts an element at the front of the deque (stack operation).
-pop(): Removes and returns the first element from the deque (stack operation).
-size(): Returns the total number of elements present in the deque.
-isEmpty(): Checks whether the deque is empty. Returns true if empty, otherwise false.
-contains(): Checks whether the specified element is present in the deque.
-clear(): Removes all elements from the deque
-
-import java.util.*;
-
-public class DequeDemo {
-    public static void main(String[] args) {
-        Deque<Integer> dq1 = new ArrayDeque<>();
-        dq1.addFirst(10);
-        dq1.addFirst(20);
-
-        Deque<Integer> dq2 = new ArrayDeque<>();
-        dq2.addLast(10);
-        dq2.addLast(20);
-
-        Deque<Integer> dq3 = new ArrayDeque<>();
-        dq3.offerFirst(10);
-        dq3.offerFirst(20);
-
-        Deque<Integer> dq4 = new ArrayDeque<>();
-        dq4.offerLast(10);
-        dq4.offerLast(20);
-
-        Deque<Integer> dq5 = new ArrayDeque<>();
-        dq5.addLast(10);
-        dq5.addLast(20);
-        dq5.removeFirst();
-
-        Deque<Integer> dq6 = new ArrayDeque<>();
-        dq6.addLast(10);
-        dq6.addLast(20);
-        dq6.removeLast();
-
-        Deque<Integer> dq7 = new ArrayDeque<>();
-        dq7.addLast(10);
-        dq7.addLast(20);
-        dq7.pollFirst();
-
-        Deque<Integer> dq8 = new ArrayDeque<>();
-        dq8.addLast(10);
-        dq8.addLast(20);
-        dq8.pollLast();
-
-        Deque<Integer> dq9 = new ArrayDeque<>();
-        dq9.addLast(10);
-        dq9.addLast(20);
-        dq9.getFirst();
-
-        Deque<Integer> dq10 = new ArrayDeque<>();
-        dq10.addLast(10);
-        dq10.addLast(20);
-        dq10.getLast();
-
-        Deque<Integer> dq11 = new ArrayDeque<>();
-        dq11.addLast(10);
-        dq11.addLast(20);
-        dq11.peekFirst();
-
-        Deque<Integer> dq12 = new ArrayDeque<>();
-        dq12.addLast(10);
-        dq12.addLast(20);
-        dq12.peekLast();
-
-        Deque<Integer> dq13 = new ArrayDeque<>();
-        dq13.push(10);
-        dq13.push(20);
-
-        Deque<Integer> dq14 = new ArrayDeque<>();
-        dq14.push(10);
-        dq14.push(20);
-        dq14.pop();
-
-        Deque<Integer> dq15 = new ArrayDeque<>();
-        dq15.addLast(10);
-        dq15.addLast(20);
-        dq15.size();
-
-        Deque<Integer> dq16 = new ArrayDeque<>();
-        dq16.addLast(10);
-        dq16.isEmpty();
-
-        Deque<Integer> dq17 = new ArrayDeque<>();
-        dq17.addLast(10);
-        dq17.addLast(20);
-        dq17.contains(20);
-
-        Deque<Integer> dq18 = new ArrayDeque<>();
-        dq18.addLast(10);
-        dq18.addLast(20);
-        dq18.clear();
+        while(!obj.isEmpty())
+        {
+            System.out.println(obj.poll());
+        }
     }
 }
 
+Output:
+30
+20
+10
