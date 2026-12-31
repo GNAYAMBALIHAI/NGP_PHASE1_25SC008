@@ -1,1 +1,247 @@
-
+1.DIFFERENT NUMBER OF PARAMETER:
+import java.util.*;
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        Main m=new Main();
+        m.add(a,b);
+        m.add(a,b,c);
+    }
+}
+2.DIFFERENT TYPES OF PARAMETER:
+import java.util.*;
+class Main{
+    void display(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    void display(double c,char d){
+        System.out.println(c+" "+d);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        float b=sc.nextFloat();
+        double c=sc.nextDouble();
+        char d=sc.next().charAt(0);
+        Main m=new Main();
+        m.display(a,b);
+        m.display(c,d);
+    }
+}
+3.DIFFERENT ORDER OF PARAMETER:
+import java.util.*;
+class Main{
+    void display(int a,char b){
+        System.out.println(a+" "+b);
+    }
+    void display(char a,int b){
+        System.out.println(a+" "+b);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        char b=sc.next().charAt(0);
+        Main m=new Main();
+        m.display(a,b);
+        m.display(b,a);
+    }
+}
+4.OVERLOADING:
+import java.util.*;
+class Student{
+    String name;
+    int regno;
+    Student(String n,int r)
+    {
+        this.name=n;
+        this.regno=r;
+    }
+   int calculateTotal(int m1, int m2)
+    {
+        return m1+m2;
+    }
+    int calculateTotal(int m1, int m2, int m3)
+    {
+        return m1+m2+m3;
+    }
+    int calculateTotal(int m1, int m2, int m3, int m4)
+    {
+        return m1+m2+m3;
+    }
+    void display(int total)
+    {
+        System.out.println(" -----student details-------");
+        System.out.println("Student Name: "+name);
+ System.out.println("Enter  Student Register Name: "+regno);
+        System.out.println("Total Marks : "+total);
+       
+    }
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+System.out.println("Enter Student Name:");
+        String name =obj.nextLine();
+System.out.println("Enter  Student Register Name:");  
+        int rno=obj.nextInt();
+        Student s=new Student(name,rno);
+System.out.println("Enter no of subjects");
+int n=obj.nextInt();
+int total=0;
+int m1,m2,m3,m4;
+switch(n)
+{
+    case 2:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        total=s.calculateTotal(m1,m2);
+        break;
+    case 3:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        System.out.print("Enter Mark 3 :");
+         m3=obj.nextInt();
+        total=s.calculateTotal(m1,m2,m3);
+        break;
+        case 4:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        System.out.print("Enter Mark 3 :");
+         m3=obj.nextInt();
+        System.out.print("Enter Mark 4 :");
+         m4=obj.nextInt();
+        total=s.calculateTotal(m1,m2,m3,m4);
+        break;
+        default:
+        System.out.print("Invalid Input");
+       
+       
+}
+s.display(total);
+    }
+}
+5.OVERRIDING:
+import java.util.*;
+class payment{
+    void pay(){
+        System.out.println("Payment will procced by bank");
+    }
+}
+class Gpay extends payment{
+    void pay(){
+        System.out.print("Need pin");
+    }
+}
+class creditcard extends Gpay{
+    void pay(){
+        System.out.print("Number & expiry date");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        payment g=new Gpay();
+        g.pay();
+        payment c=new creditcard();
+        c.pay();
+    }
+}
+6.
+import java.util.*;
+class Shape{
+   void CalculateArea(){
+       System.out.println("Calculate Area of Shape: ");
+   }
+}
+class Circle extends Shape{
+    void CalculateArea(double r){
+        System.out.println("Area of Circle: "+(3.14*(r*r)));
+    }
+}
+class Rectangle extends Shape{
+    void CalculateArea(double l,double b,double h){
+        System.out.print("Area of Rectangle: "+(l*b*h));
+    }
+}
+class Triangle extends Shape{
+    void CalculateArea(double d,double h){
+        System.out.print("Area of Triangle: "+(0.5*(d*h)));
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the Radius: ");
+        double r =sc.nextDouble();
+        System.out.print("Enter the length: ");
+        double l=sc.nextDouble();
+        System.out.print("Enter the Breadth: ");
+        double b=sc.nextDouble();
+        System.out.print("Enter the Height: ");
+        double h=sc.nextDouble();
+        System.out.print("Enter the Base: ");
+        double d=sc.nextInt();
+        Circle c=new Circle();
+        c.CalculateArea(r);
+        Rectangle e =new Rectangle();
+        e.CalculateArea(l,b,h);
+        Triangle t=new  Triangle();
+        t.CalculateArea(d,h);
+         }
+}
+7.ABSTRACT KEYWORD:
+abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("Car starts with key.");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.print("Bike start as self.");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+     Car c=new Car();
+     c.start();
+     Bike b=new Bike();
+     b.start();
+    }
+}
+8.INTERFACE KEYWORD:
+import java.util.*;
+interface Camera{
+    void photo();
+}
+interface music{
+    void playsongs();
+}
+class Oppo implements Camera,music{
+public void photo(){
+    System.out.println("Clarity of picture.");
+}
+public void playsongs(){
+    System.out.println("Clear sound of lyrics.");
+}}
+class Main{
+    public static void main (String[] args) {
+    Oppo o=new Oppo();
+    o.photo();
+    o.playsongs();
+    }
+}
