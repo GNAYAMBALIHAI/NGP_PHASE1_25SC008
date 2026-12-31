@@ -1,0 +1,198 @@
+1.STRING:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.next();
+        int c=0;
+        for(char ch:s.toCharArray())
+        c++;
+        System.out.print(c);
+    }
+}
+2.COUNT NUMBER OF WORDS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int n=0;
+        for(char ch:s.toCharArray()){
+            if(ch==' ')
+            n++;
+        }
+        System.out.print("No of words:"+(n+1));
+    }
+}
+3.COUNT VOWELS:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int n=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+            n++;
+        }
+        System.out.print("vowels count:"+ n);
+    }
+}
+4.COUNT VOWELS OF UPPERCASE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int n=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+            n++;
+        }
+        System.out.print("vowels count:"+ n);
+    }
+}
+5.UPPERCASE TO LOWERCASE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+          ch=(char)(ch+32);
+          System.out.print(ch);
+        }
+    }
+}
+6.LOWERCASE TO UPPERCASE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+          ch=(char)(ch-32);
+          System.out.print(ch);
+        }
+    }
+}
+7.TOGGLE UPPERCASE & LOWERCASE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+          if(ch>='a' && ch<='z')
+          ch = (char)(ch-32);
+          else if(ch>='A' && ch<='Z')
+          ch = (char)(ch+32);
+          else
+          System.out.print(ch);
+          System.out.print(ch);
+        }
+    }
+}
+8.REVERSE THE STRING:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        String rev=" ";
+        for(char ch:s.toCharArray())
+         rev=ch+rev;
+         System.out.print(rev);
+    }
+}
+9.PRINT TNE OCCURENCE OF A LETTER USING FREQUENCY ELEMENT:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray()){
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++){
+            if(arr[i]>1)
+            System.out.println((char)(i)+""+arr[i]);
+        }
+    }
+}
+10.PALINDROME:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        String rev="";
+        for(char ch:s.toCharArray())
+            rev=ch+rev;
+            if(rev.equals(s))
+            System.out.print(s+ " is a palindrome");
+            else
+            System.out.print(s+ " is not a palindrome");
+   
+    }
+}
+11.REVERSE STRING BY WORD by WORD:
+mport java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            String res ="";
+            String b [] = s.split(" ");
+            for(String w:b){
+                String rev = "";
+                for(char ch : w.toCharArray())
+                    rev = ch+rev;
+                    res = res + rev +" ";
+               
+            }
+            System.out.print(res.trim());
+    }
+}
+12.APPEND STRING:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String a=sc.nextLine();
+        String b=sc.nextLine();
+        StringBuilder obj1=new StringBuilder(a);
+        obj1.append(b);
+        System.out.print(obj1);
+    }
+}
+
+13.DELETE STRING:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        StringBuilder obj1=new StringBuilder(s);
+        obj1.delete(a,b);
+        System.out.print(obj1);
+    }
+}
+14.USING DELETECharAt:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int a=sc.nextInt();
+        StringBuilder obj1=new StringBuilder(s);
+        obj1.deleteCharAt(a);
+        System.out.print(obj1);
+    }
+}
+
+
+
